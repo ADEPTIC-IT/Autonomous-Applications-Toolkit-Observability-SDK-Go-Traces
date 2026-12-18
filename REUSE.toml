@@ -1,0 +1,14 @@
+# Declares copyright and license for files that cannot carry an inline SPDX header.
+version = 1
+
+[[annotations]]
+precedence = "aggregate"
+path = [
+  "NOTICE",
+  "THIRD-PARTY-NOTICES.md",
+  ".gitignore",
+  "go.sum",
+  "go.mod"
+]
+SPDX-FileCopyrightText = "Reply S.p.A. (https://www.reply.com/contents/Reply_Company_Information_it.pdf)"
+SPDX-License-Identifier = "Apache-2.0"
