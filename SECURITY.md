@@ -60,7 +60,7 @@ Upon receipt of a report, the core maintainers will:
 * Provide an estimated timeline for a fix.
 * Once the fix is released, we will publish a security advisory and give credit to the reporter (unless you prefer to remain anonymous).
 
-![Response Process](docs/security-workflow.png)
+![Response Process](docs/assets/open-source/security-workflow.png)
 
 ### Disclosure Policy
 We follow a **Coordinated Vulnerability Disclosure** (CVD) policy with a **90-day disclosure window**. We ask that you do not share details of the vulnerability publicly until a fix has been released or the 90-day window has passed, whichever comes first.
